@@ -1,1 +1,1 @@
-This is a Markdown file. We will use this file to learn Git.
+This is a Markdown file. 
